@@ -1,1 +1,1 @@
-Conflit C - base
+Conflit C - version FEATURE avec astuce
