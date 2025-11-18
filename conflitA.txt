@@ -1,1 +1,1 @@
-Conflit A - version MAIN
+Conflit A - version MAIN + FEATURE
